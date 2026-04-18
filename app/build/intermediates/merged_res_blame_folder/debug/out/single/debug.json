@@ -1,0 +1,130 @@
+[
+    {
+        "merged": "F:\\AndroidDev\\.gradle\\daemon\\8.2\\com.example.musicplayer.app-merged_res-4:\\drawable_ic_launcher_foreground.xml.flat",
+        "source": "F:\\AndroidDev\\.gradle\\daemon\\8.2\\com.example.musicplayer.app-main-6:\\drawable\\ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "F:\\AndroidDev\\.gradle\\daemon\\8.2\\com.example.musicplayer.app-merged_res-4:\\drawable_ic_pause.xml.flat",
+        "source": "F:\\AndroidDev\\.gradle\\daemon\\8.2\\com.example.musicplayer.app-main-6:\\drawable\\ic_pause.xml"
+    },
+    {
+        "merged": "F:\\AndroidDev\\.gradle\\daemon\\8.2\\com.example.musicplayer.app-merged_res-4:\\layout_item_media.xml.flat",
+        "source": "F:\\AndroidDev\\.gradle\\daemon\\8.2\\com.example.musicplayer.app-main-6:\\layout\\item_media.xml"
+    },
+    {
+        "merged": "F:\\AndroidDev\\.gradle\\daemon\\8.2\\com.example.musicplayer.app-merged_res-4:\\drawable_ic_music_note_large.xml.flat",
+        "source": "F:\\AndroidDev\\.gradle\\daemon\\8.2\\com.example.musicplayer.app-main-6:\\drawable\\ic_music_note_large.xml"
+    },
+    {
+        "merged": "F:\\AndroidDev\\.gradle\\daemon\\8.2\\com.example.musicplayer.app-merged_res-4:\\drawable_bg_mini_art.xml.flat",
+        "source": "F:\\AndroidDev\\.gradle\\daemon\\8.2\\com.example.musicplayer.app-main-6:\\drawable\\bg_mini_art.xml"
+    },
+    {
+        "merged": "F:\\AndroidDev\\.gradle\\daemon\\8.2\\com.example.musicplayer.app-merged_res-4:\\drawable_bg_video_overlay.xml.flat",
+        "source": "F:\\AndroidDev\\.gradle\\daemon\\8.2\\com.example.musicplayer.app-main-6:\\drawable\\bg_video_overlay.xml"
+    },
+    {
+        "merged": "F:\\AndroidDev\\.gradle\\daemon\\8.2\\com.example.musicplayer.app-merged_res-4:\\mipmap-hdpi_ic_launcher_round.xml.flat",
+        "source": "F:\\AndroidDev\\.gradle\\daemon\\8.2\\com.example.musicplayer.app-main-6:\\mipmap-hdpi\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "F:\\AndroidDev\\.gradle\\daemon\\8.2\\com.example.musicplayer.app-merged_res-4:\\mipmap-mdpi_ic_launcher.xml.flat",
+        "source": "F:\\AndroidDev\\.gradle\\daemon\\8.2\\com.example.musicplayer.app-main-6:\\mipmap-mdpi\\ic_launcher.xml"
+    },
+    {
+        "merged": "F:\\AndroidDev\\.gradle\\daemon\\8.2\\com.example.musicplayer.app-merged_res-4:\\drawable_ic_music_note.xml.flat",
+        "source": "F:\\AndroidDev\\.gradle\\daemon\\8.2\\com.example.musicplayer.app-main-6:\\drawable\\ic_music_note.xml"
+    },
+    {
+        "merged": "F:\\AndroidDev\\.gradle\\daemon\\8.2\\com.example.musicplayer.app-merged_res-4:\\drawable_ic_skip_previous.xml.flat",
+        "source": "F:\\AndroidDev\\.gradle\\daemon\\8.2\\com.example.musicplayer.app-main-6:\\drawable\\ic_skip_previous.xml"
+    },
+    {
+        "merged": "F:\\AndroidDev\\.gradle\\daemon\\8.2\\com.example.musicplayer.app-merged_res-4:\\drawable_ic_arrow_back.xml.flat",
+        "source": "F:\\AndroidDev\\.gradle\\daemon\\8.2\\com.example.musicplayer.app-main-6:\\drawable\\ic_arrow_back.xml"
+    },
+    {
+        "merged": "F:\\AndroidDev\\.gradle\\daemon\\8.2\\com.example.musicplayer.app-merged_res-4:\\mipmap-mdpi_ic_launcher_round.xml.flat",
+        "source": "F:\\AndroidDev\\.gradle\\daemon\\8.2\\com.example.musicplayer.app-main-6:\\mipmap-mdpi\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "F:\\AndroidDev\\.gradle\\daemon\\8.2\\com.example.musicplayer.app-merged_res-4:\\drawable_bg_album_art.xml.flat",
+        "source": "F:\\AndroidDev\\.gradle\\daemon\\8.2\\com.example.musicplayer.app-main-6:\\drawable\\bg_album_art.xml"
+    },
+    {
+        "merged": "F:\\AndroidDev\\.gradle\\daemon\\8.2\\com.example.musicplayer.app-merged_res-4:\\drawable_ic_play.xml.flat",
+        "source": "F:\\AndroidDev\\.gradle\\daemon\\8.2\\com.example.musicplayer.app-main-6:\\drawable\\ic_play.xml"
+    },
+    {
+        "merged": "F:\\AndroidDev\\.gradle\\daemon\\8.2\\com.example.musicplayer.app-merged_res-4:\\mipmap-xxxhdpi_ic_launcher_round.xml.flat",
+        "source": "F:\\AndroidDev\\.gradle\\daemon\\8.2\\com.example.musicplayer.app-main-6:\\mipmap-xxxhdpi\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "F:\\AndroidDev\\.gradle\\daemon\\8.2\\com.example.musicplayer.app-merged_res-4:\\mipmap-xxhdpi_ic_launcher_round.xml.flat",
+        "source": "F:\\AndroidDev\\.gradle\\daemon\\8.2\\com.example.musicplayer.app-main-6:\\mipmap-xxhdpi\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "F:\\AndroidDev\\.gradle\\daemon\\8.2\\com.example.musicplayer.app-merged_res-4:\\layout_activity_player.xml.flat",
+        "source": "F:\\AndroidDev\\.gradle\\daemon\\8.2\\com.example.musicplayer.app-main-6:\\layout\\activity_player.xml"
+    },
+    {
+        "merged": "F:\\AndroidDev\\.gradle\\daemon\\8.2\\com.example.musicplayer.app-merged_res-4:\\layout_activity_main.xml.flat",
+        "source": "F:\\AndroidDev\\.gradle\\daemon\\8.2\\com.example.musicplayer.app-main-6:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "F:\\AndroidDev\\.gradle\\daemon\\8.2\\com.example.musicplayer.app-merged_res-4:\\drawable_ic_video_placeholder.xml.flat",
+        "source": "F:\\AndroidDev\\.gradle\\daemon\\8.2\\com.example.musicplayer.app-main-6:\\drawable\\ic_video_placeholder.xml"
+    },
+    {
+        "merged": "F:\\AndroidDev\\.gradle\\daemon\\8.2\\com.example.musicplayer.app-merged_res-4:\\drawable_bg_thumbnail.xml.flat",
+        "source": "F:\\AndroidDev\\.gradle\\daemon\\8.2\\com.example.musicplayer.app-main-6:\\drawable\\bg_thumbnail.xml"
+    },
+    {
+        "merged": "com.example.musicplayer.app-merged_res-4:/layout_activity_main.xml.flat",
+        "source": "com.example.musicplayer.app-main-6:/layout/activity_main.xml"
+    },
+    {
+        "merged": "F:\\AndroidDev\\.gradle\\daemon\\8.2\\com.example.musicplayer.app-merged_res-4:\\drawable_ic_music_placeholder.xml.flat",
+        "source": "F:\\AndroidDev\\.gradle\\daemon\\8.2\\com.example.musicplayer.app-main-6:\\drawable\\ic_music_placeholder.xml"
+    },
+    {
+        "merged": "F:\\AndroidDev\\.gradle\\daemon\\8.2\\com.example.musicplayer.app-merged_res-4:\\mipmap-hdpi_ic_launcher.xml.flat",
+        "source": "F:\\AndroidDev\\.gradle\\daemon\\8.2\\com.example.musicplayer.app-main-6:\\mipmap-hdpi\\ic_launcher.xml"
+    },
+    {
+        "merged": "F:\\AndroidDev\\.gradle\\daemon\\8.2\\com.example.musicplayer.app-merged_res-4:\\mipmap-xhdpi_ic_launcher.xml.flat",
+        "source": "F:\\AndroidDev\\.gradle\\daemon\\8.2\\com.example.musicplayer.app-main-6:\\mipmap-xhdpi\\ic_launcher.xml"
+    },
+    {
+        "merged": "F:\\AndroidDev\\.gradle\\daemon\\8.2\\com.example.musicplayer.app-merged_res-4:\\mipmap-xxhdpi_ic_launcher.xml.flat",
+        "source": "F:\\AndroidDev\\.gradle\\daemon\\8.2\\com.example.musicplayer.app-main-6:\\mipmap-xxhdpi\\ic_launcher.xml"
+    },
+    {
+        "merged": "F:\\AndroidDev\\.gradle\\daemon\\8.2\\com.example.musicplayer.app-merged_res-4:\\mipmap-xhdpi_ic_launcher_round.xml.flat",
+        "source": "F:\\AndroidDev\\.gradle\\daemon\\8.2\\com.example.musicplayer.app-main-6:\\mipmap-xhdpi\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "F:\\AndroidDev\\.gradle\\daemon\\8.2\\com.example.musicplayer.app-merged_res-4:\\drawable_ic_equalizer.xml.flat",
+        "source": "F:\\AndroidDev\\.gradle\\daemon\\8.2\\com.example.musicplayer.app-main-6:\\drawable\\ic_equalizer.xml"
+    },
+    {
+        "merged": "F:\\AndroidDev\\.gradle\\daemon\\8.2\\com.example.musicplayer.app-merged_res-4:\\mipmap-xxxhdpi_ic_launcher.xml.flat",
+        "source": "F:\\AndroidDev\\.gradle\\daemon\\8.2\\com.example.musicplayer.app-main-6:\\mipmap-xxxhdpi\\ic_launcher.xml"
+    },
+    {
+        "merged": "F:\\AndroidDev\\.gradle\\daemon\\8.2\\com.example.musicplayer.app-merged_res-4:\\layout_activity_video_player.xml.flat",
+        "source": "F:\\AndroidDev\\.gradle\\daemon\\8.2\\com.example.musicplayer.app-main-6:\\layout\\activity_video_player.xml"
+    },
+    {
+        "merged": "F:\\AndroidDev\\.gradle\\daemon\\8.2\\com.example.musicplayer.app-merged_res-4:\\drawable_ic_stop.xml.flat",
+        "source": "F:\\AndroidDev\\.gradle\\daemon\\8.2\\com.example.musicplayer.app-main-6:\\drawable\\ic_stop.xml"
+    },
+    {
+        "merged": "F:\\AndroidDev\\.gradle\\daemon\\8.2\\com.example.musicplayer.app-merged_res-4:\\drawable_bg_search.xml.flat",
+        "source": "F:\\AndroidDev\\.gradle\\daemon\\8.2\\com.example.musicplayer.app-main-6:\\drawable\\bg_search.xml"
+    },
+    {
+        "merged": "F:\\AndroidDev\\.gradle\\daemon\\8.2\\com.example.musicplayer.app-merged_res-4:\\drawable_ic_skip_next.xml.flat",
+        "source": "F:\\AndroidDev\\.gradle\\daemon\\8.2\\com.example.musicplayer.app-main-6:\\drawable\\ic_skip_next.xml"
+    }
+]

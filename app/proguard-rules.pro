@@ -1,0 +1,2 @@
+-keep class com.example.musicplayer.model.** { *; }
+-keep class com.example.musicplayer.service.** { *; }

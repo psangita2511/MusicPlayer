@@ -1,0 +1,22 @@
+[
+    {
+        "merged": "F:\\AndroidDev\\.gradle\\daemon\\8.2\\com.example.musicplayer.app-mergeDebugResources-3:\\layout\\item_media.xml",
+        "source": "F:\\AndroidDev\\.gradle\\daemon\\8.2\\com.example.musicplayer.app-main-6:\\layout\\item_media.xml"
+    },
+    {
+        "merged": "F:\\AndroidDev\\.gradle\\daemon\\8.2\\com.example.musicplayer.app-mergeDebugResources-3:\\layout\\activity_video_player.xml",
+        "source": "F:\\AndroidDev\\.gradle\\daemon\\8.2\\com.example.musicplayer.app-main-6:\\layout\\activity_video_player.xml"
+    },
+    {
+        "merged": "F:\\AndroidDev\\.gradle\\daemon\\8.2\\com.example.musicplayer.app-mergeDebugResources-3:\\layout\\activity_player.xml",
+        "source": "F:\\AndroidDev\\.gradle\\daemon\\8.2\\com.example.musicplayer.app-main-6:\\layout\\activity_player.xml"
+    },
+    {
+        "merged": "com.example.musicplayer.app-mergeDebugResources-3:/layout/activity_main.xml",
+        "source": "com.example.musicplayer.app-main-6:/layout/activity_main.xml"
+    },
+    {
+        "merged": "F:\\AndroidDev\\.gradle\\daemon\\8.2\\com.example.musicplayer.app-mergeDebugResources-3:\\layout\\activity_main.xml",
+        "source": "F:\\AndroidDev\\.gradle\\daemon\\8.2\\com.example.musicplayer.app-main-6:\\layout\\activity_main.xml"
+    }
+]
